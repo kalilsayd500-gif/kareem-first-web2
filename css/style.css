@@ -1,0 +1,16 @@
+*{
+    perspective: 1000px;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.navbar a{
+    transition: all 0.2s linear;
+}
+
+
+.navbar a:hover{
+    transform: scale(1.2);
+}
